@@ -84,4 +84,6 @@ html_sidebars = {
     ],
 }
 
-html_baseurl = "chemgp.rgoswami.me"
+html_baseurl = "https://chemgp.rgoswami.me/"
+sitemap_url_scheme = "{link}"
+html_extra_path = ["robots.txt", "llms.txt", "llms-full.txt"]

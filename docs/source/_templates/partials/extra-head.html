@@ -1,15 +1,3 @@
-<!-- antics analytics (privacy-first; no cookies, no fingerprinting) -->
-<script>
-(function () {
-  var tracker = document.createElement("script");
-  tracker.defer = true;
-  tracker.src = "https://antics-api.turtletech.us/antics.js";
-  if (
-    location.hostname === "lode-org.github.io" &&
-    location.pathname.replace(/\/+$/, "").toLowerCase().startsWith("/chemgp")
-  ) {
-    tracker.dataset.token = "317f37c4e08948f29e273217acdf4ab0";
-  }
-  document.head.appendChild(tracker);
-})();
-</script>
+<!-- Antics analytics -->
+<script defer src="https://antics-api.turtletech.us/antics.js" data-token="317f37c4e08948f29e273217acdf4ab0"></script>
+<script>window.antics=window.antics||{event:function(){}};document.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.hostname&&a.hostname!==location.hostname)antics.event('Outbound Link',{url:a.href});});</script>
